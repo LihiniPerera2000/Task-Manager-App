@@ -1,46 +1,62 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using TaskManager.Models;
-using TaskManager.Services;
+using System.Collections.Generic;
+using System.Linq;
 
 namespace TaskManager.Pages.Projects
 {
     public class IndexModel : PageModel
     {
-        private readonly JsonFileService _jsonService;
-
-        public IndexModel(JsonFileService jsonService)
-        {
-            _jsonService = jsonService;
-        }
-
-        public List<Project> ProjectList { get; set; } = new();
+        public List<Project> ProjectList { get; set; } = new List<Project>();
 
         [BindProperty]
         public string ProjectName { get; set; }
 
+        [BindProperty]
+        public string ProjectDescription { get; set; }
+
         public void OnGet()
         {
-            ProjectList = _jsonService.GetProjects();
+            // Load projects
+            ProjectList = ProjectStorage.GetProjects();
         }
 
         public IActionResult OnPost()
         {
-            var projects = _jsonService.GetProjects();
-
-            var newProject = new Project
+            if (!string.IsNullOrEmpty(ProjectName) && !string.IsNullOrEmpty(ProjectDescription))
             {
-                Id = projects.Any() ? projects.Max(p => p.Id) + 1 : 1,
-                Name = ProjectName
-            };
-
-            projects.Add(newProject);
-            _jsonService.SaveProjects(projects);
-
+                ProjectStorage.AddProject(ProjectName, ProjectDescription);
+            }
             return RedirectToPage();
         }
     }
+
+    public static class ProjectStorage
+    {
+        private static List<Project> _projects = new List<Project>();
+        private static int _nextId = 1;
+
+        public static List<Project> GetProjects() => _projects;
+
+        public static void AddProject(string name, string description)
+        {
+            _projects.Add(new Project
+            {
+                Id = _nextId++,
+                Name = name,
+                Description = description
+            });
+        }
+    }
+
+    public class Project
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string Description { get; set; }
+    }
 }
+
 
 
 

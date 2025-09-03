@@ -45,5 +45,10 @@
         "IsCompleted": false
       }
     ]
+  },
+  {
+    "Id": 4,
+    "Name": "IoT Waste management system project",
+    "Tasks": []
   }
 ]
