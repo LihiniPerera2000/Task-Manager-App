@@ -1,0 +1,84 @@
+﻿@* @page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<link rel="stylesheet" href="~/css/Index.css">
+
+<div class="hero-section">
+    <h1>Welcome to Taskly!</h1>
+    <p>Organize, track, and complete your tasks with style!</p>
+    <a href="/Projects/Index" class="btn btn-custom">Get Started</a>
+</div>
+
+<div class="container my-5">
+    <div class="row text-center">
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>Easy Task Management</h4>
+                <p>Create and manage your tasks effortlessly.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>Stay Organized</h4>
+                <p>Track deadlines and priorities with ease.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>Boost Productivity</h4>
+                <p>Focus on what matters most and get more done.</p>
+            </div>
+        </div>
+    </div>
+</div>
+ *@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center bg-primary text-white py-5 mb-5">
+    <h1 class="display-4 fw-bold">Welcome to Taskly!</h1>
+    <p class="lead">Organize, track, and complete your tasks with style!</p>
+    <a href="/Projects/Index" class="btn btn-light btn-lg mt-3">Get Started</a>
+</div>
+
+<div class="container my-5">
+    <div class="row text-center g-4">
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <div class="card-body">
+                    <h4 class="card-title text-primary">Easy Task Management</h4>
+                    <p class="card-text">Create and manage your tasks effortlessly.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <div class="card-body">
+                    <h4 class="card-title text-primary">Stay Organized</h4>
+                    <p class="card-text">Track deadlines and priorities with ease.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <div class="card-body">
+                    <h4 class="card-title text-primary">Boost Productivity</h4>
+                    <p class="card-text">Focus on what matters most and get more done.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* <footer class="bg-dark text-white text-center py-3 mt-5">
+    © 2025 Taskly - All Rights Reserved
+</footer>
+ *@

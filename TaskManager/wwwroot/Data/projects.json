@@ -1,0 +1,49 @@
+[
+  {
+    "Id": 1,
+    "Name": "UI design for cutting system",
+    "Tasks": [
+      {
+        "Id": 1,
+        "Description": "Identify user requirments",
+        "IsCompleted": true
+      },
+      {
+        "Id": 2,
+        "Description": "Design basic structures with figma",
+        "IsCompleted": false
+      },
+      {
+        "Id": 3,
+        "Description": "Identify navigations",
+        "IsCompleted": false
+      },
+      {
+        "Id": 4,
+        "Description": "design ui with figma",
+        "IsCompleted": false
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Name": "Learning Management System",
+    "Tasks": []
+  },
+  {
+    "Id": 3,
+    "Name": "Student Management System",
+    "Tasks": [
+      {
+        "Id": 1,
+        "Description": "Design basic structures with figma",
+        "IsCompleted": false
+      },
+      {
+        "Id": 2,
+        "Description": "Identify user requirments",
+        "IsCompleted": false
+      }
+    ]
+  }
+]

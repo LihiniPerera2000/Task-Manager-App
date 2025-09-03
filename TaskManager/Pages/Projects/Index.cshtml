@@ -1,0 +1,45 @@
+﻿@page
+@model TaskManager.Pages.Projects.IndexModel
+@{
+    ViewData["Title"] = "Projects";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg p-4">
+        <h2 class="text-center mb-4 text-dark">PROJECTS</h2>
+
+
+        <form method="post" class="d-flex gap-2 mb-4">
+            <input type="text" name="ProjectName" class="form-control" placeholder="Enter project name" required />
+            <button type="submit" class="btn btn-primary btn-sm"> ➕ Add </button>
+        </form>
+
+        <ul class="list-group mb-4 gap-2">
+            @if (Model.ProjectList != null && Model.ProjectList.Any())
+            {
+                foreach (var project in Model.ProjectList)
+                {
+                    <li class="list-group-item list-group-item-primary d-flex justify-content-between align-items-center">
+                        <span> @project.Name</span>
+                        <a asp-page="/Tasks/Index" asp-route-projectId="@project.Id" class="btn btn-outline-primary">
+                            View Tasks 
+                        </a>
+                    </li>
+                }
+            }
+            else
+            {
+                <li class="list-group-item text-center text-muted">No projects available. Add one above!</li>
+            }
+        </ul>
+
+        @* <a asp-page="/Index" class="btn btn-outline-primary ">Back to Home</a> *@
+        <a asp-page="/Index" class="btn btn-primary btn-block mb-4 ">Back to Home</a>
+    </div>
+</div>
+
+@* <footer class="bg-dark text-white text-center py-3 mt-5">
+    © 2025 Taskly - All Rights Reserved
+</footer> *@
+
+

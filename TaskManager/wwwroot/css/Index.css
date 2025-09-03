@@ -1,0 +1,59 @@
+﻿body {
+    background: linear-gradient( to bottom, #1f3b2a 0%, #2D4230 40%, #5E936C 65%, #93DA97 85%, #E8FFD7 100% );
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-section {
+    text-align: center;
+    padding: 80px 20px;
+    color: white;
+}
+
+    .hero-section h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .hero-section p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+    }
+
+.btn-custom {
+    background-color: #E8FFD7;
+    color: #2D4230;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 12px 30px;
+    transition: 0.3s;
+}
+
+    .btn-custom:hover {
+        background-color: #93DA97;
+        transform: scale(1.05);
+    }
+
+.card-custom {
+    border: none;
+    background-color: #E8FFD7;
+    height: 130px;
+    color: #2D4230;
+    border-radius: 20px;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.4s;
+}
+
+    .card-custom:hover {
+        transform: translateY(-10px);
+        box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.2);
+    }
+
+.footer {
+    text-align: center;
+    padding: 5px;
+    color: white;
+    opacity: 0.8;
+}
